@@ -1,0 +1,6 @@
+line_no,sku,description_of_goods,hs_code,country_of_origin,qty,unit,unit_value_usd,net_weight_kg,gross_weight_kg,carton_marks
+1,ALU-HS-402,"Anodized 6061 aluminum LED heatsink enclosures for industrial lighting",7616.99.51,China,120,pcs,8.50,18.40,20.10,CTN 1-2
+2,SIL-GSK-19,"Molded food-grade silicone sealing rings for espresso machines",3926.90.99,China,300,pcs,1.25,4.50,5.20,CTN 3
+3,CNC-BRK-08,"Machined stainless steel 304 mounting brackets for studio monitors",7326.90.86,Vietnam,50,pcs,6.80,11.00,12.10,CTN 4
+4,CBL-USB-2M,"Braided nylon USB-C shielded data cables for POS terminals",8544.42.90,China,200,pcs,2.40,7.20,8.10,CTN 5
+5,COT-TEE-M,"Knit 100% combed cotton men's short-sleeve t-shirts (unbranded)",6109.10.00,Portugal,80,pcs,9.00,14.40,15.60,CTN 6-7
