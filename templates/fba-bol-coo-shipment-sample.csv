@@ -1,0 +1,6 @@
+line_no,sku,fba_shipment_id,amazon_ref_id,description_of_goods,hs_code,country_of_origin,origin_criterion,qty,unit,unit_cost_usd,cartons,carton_dims_cm,cbm,net_weight_kg,gross_weight_kg,carton_marks
+1,FBA-ALU-402,FBA18XYZ9021,2K9M4P8Q,"Anodized 6061 aluminum LED heatsink enclosures for industrial lighting",7616.99.51,China,WP,120,pcs,8.50,4,48x36x28,0.194,36.80,40.20,CTN 1-4 / ONT8
+2,FBA-SIL-019,FBA18XYZ9021,2K9M4P8Q,"Molded food-grade silicone sealing rings for espresso machines",3926.90.99,China,WP,300,pcs,1.25,2,40x30x25,0.060,9.00,10.40,CTN 5-6 / ONT8
+3,FBA-CNC-008,FBA18XYZ9021,2K9M4P8Q,"Machined 304 stainless steel mounting brackets for studio monitors",7326.90.86,Vietnam,PSR,80,pcs,6.80,2,45x35x30,0.095,17.60,19.40,CTN 7-8 / ONT8
+4,FBA-CBL-200,FBA18XYZ9021,2K9M4P8Q,"Braided nylon USB-C shielded data cables for POS terminals",8544.42.90,China,PSR,200,pcs,2.40,1,42x32x24,0.032,7.20,8.10,CTN 9 / ONT8
+5,FBA-COT-105,FBA18XYZ9021,2K9M4P8Q,"Knit 100% combed cotton men's crew-neck t-shirts (unbranded)",6109.10.00,Portugal,WO,100,pcs,9.00,2,52x40x32,0.133,18.00,19.80,CTN 10-11 / ONT8
